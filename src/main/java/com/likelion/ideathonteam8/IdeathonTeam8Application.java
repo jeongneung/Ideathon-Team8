@@ -1,13 +1,13 @@
-package com.example.idea_ton;
+package com.likelion.ideathonteam8;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class IdeaTonApplication {
+public class IdeathonTeam8Application {
 
     public static void main(String[] args) {
-        SpringApplication.run(IdeaTonApplication.class, args);
+        SpringApplication.run(IdeathonTeam8Application.class, args);
     }
 
 }
